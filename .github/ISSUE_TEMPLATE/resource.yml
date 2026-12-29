@@ -1,0 +1,14 @@
+name: Resource or documentation correction
+description: Suggest a source, tool, or documentation improvement
+title: "[Resource] "
+body:
+  - type: input
+    attributes:
+      label: Official public URL
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Research use, license or reuse conditions, and limitations
+    validations:
+      required: true
