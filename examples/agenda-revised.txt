@@ -1,0 +1,3 @@
+Synthetic example: revised meeting agenda
+Item A: revised draft report
+Item B: public comment
