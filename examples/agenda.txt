@@ -1,0 +1,2 @@
+Synthetic example: meeting agenda
+Item A: draft report
